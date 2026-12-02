@@ -60,10 +60,8 @@ details{background:#fff;border-radius:10px;padding:14px 18px;margin-bottom:10px;
 summary{cursor:pointer;font-weight:700;color:var(--navy);font-size:18px}details p{margin:8px 0 0;color:#53647d}
 .quote{background:#fff;color:var(--ink);border-left:4px solid var(--blue);padding:16px 20px;border-radius:8px;margin:0;font-size:18px}
 .contact p{margin:0 0 14px}.contact a{text-decoration:none;border-bottom:1px dotted var(--blue)}.contact a.btn{border:0}
-footer{background:var(--deep);color:#8fa9c8;text-align:center;padding:26px 20px 90px;font-size:13px}
-.bar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--deep);padding:8px;gap:8px}
-.bar a{flex:1;text-align:center;padding:12px;border-radius:30px;color:#fff;text-decoration:none;font-weight:700;background:var(--blue)}.bar a.w{background:var(--wa)}
-@media(max-width:820px){.two,.stores{grid-template-columns:1fr}nav a{margin-left:10px;font-size:14px}.bar{display:flex}.map iframe{height:340px}}
+footer{background:var(--deep);color:#8fa9c8;text-align:center;padding:26px 20px;font-size:13px}
+@media(max-width:820px){.two,.stores{grid-template-columns:1fr}nav a{margin-left:10px;font-size:14px}.map iframe{height:340px}}
 </style></head><body>
 <header><div class="wrap">
 <a class="brand" href="#top"><img src="images/logo.png" alt="Mall Chashma Ghar logo"><span>MALL CHASHMA GHAR<small>PRECISION EYEWEAR EXPERT SINCE 1973</small></span></a>
@@ -137,7 +135,6 @@ footer{background:var(--deep);color:#8fa9c8;text-align:center;padding:26px 20px 
 <img src="images/storefront.jpg" alt="Mall Chashma Ghar Golghar shopfront" loading="lazy"></div></section>
 </main>
 <footer>© Mall Chashma Ghar, Gorakhpur. Demo website built from public information. Brand logos belong to their owners.</footer>
-<div class="bar"><a href="tel:+917860777666">Call</a><a class="w" href="https://wa.me/919455122786">WhatsApp</a><a href="#stores">Stores</a></div>
 <script>
 var L=[[26.751367,83.370753],[26.7472693,83.3629499],[26.7789502,83.3837238]];
 document.querySelectorAll('.store').forEach(function(b){b.addEventListener('click',function(e){if(e.target.tagName==='A')return;document.querySelectorAll('.store').forEach(function(x){x.classList.remove('on')});b.classList.add('on');var p=L[b.dataset.i];document.getElementById('map').src='https://maps.google.com/maps?q='+p[0]+','+p[1]+'&z=16&output=embed'})});
