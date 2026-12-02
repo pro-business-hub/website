@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Fitness Garage, the unisex gym in Ashok Nagar, Gorakhpur. Certified trainers, the latest machines and a great training environment. Open Mon-Sat 5 AM to 11 PM. Call 088404 76092.">
+<title>Fitness Garage | Unisex Gym in Ashok Nagar, Gorakhpur</title>
+<link rel="icon" type="image/png" sizes="64x64" href="images/icon-64.png">
+<link rel="apple-touch-icon" href="images/icon-180.png">
+<style>
+:root{--volt:#d9f227;--ink:#0f0f0f;--ink2:#171717;--ink3:#1f1f1f;--line:rgba(255,255,255,.09);--muted:#b6b6ae;--radius:18px}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;color:#f2f2ec;background:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.eyebrow{display:inline-block;font-size:12px;font-weight:800;letter-spacing:3px;text-transform:uppercase;color:var(--volt);margin-bottom:10px}
+h1,h2,h3{line-height:1.15;color:#fff;text-transform:uppercase;letter-spacing:.5px}
+h2{font-size:clamp(24px,3.4vw,34px);font-weight:900;margin-bottom:14px}
+h2 span{color:var(--volt)}
+h3{font-size:16px;font-weight:800}
+p.lead{color:var(--muted);font-size:16px;max-width:640px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 26px;border-radius:999px;font-size:15px;font-weight:800;text-decoration:none;transition:transform .15s,background .2s;letter-spacing:.3px;cursor:pointer;border:0;text-transform:uppercase}
+.btn:hover{transform:translateY(-1px)}
+.btn-primary{background:var(--volt);color:#111}
+.btn-ghost{border:2px solid var(--volt);color:var(--volt)}
+/* topbar */
+.topbar{background:#000;border-bottom:1px solid var(--line);font-size:13px;color:var(--muted)}
+.topbar .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:9px;padding-bottom:9px}
+.topbar a{color:var(--volt);text-decoration:none;font-weight:700}
+/* header */
+header.site{position:sticky;top:0;z-index:50;background:rgba(15,15,15,.93);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;padding-top:14px;padding-bottom:14px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff;font-weight:900;font-size:20px;letter-spacing:1px;text-transform:uppercase}
+.logo img{width:40px;height:40px;border-radius:10px}
+.logo small{display:block;font-size:11px;font-weight:700;letter-spacing:2px;color:var(--volt)}
+nav.menu{display:flex;gap:26px}
+nav.menu a{text-decoration:none;color:#dcdcd4;font-size:14.5px;font-weight:700;text-transform:uppercase;letter-spacing:.5px}
+nav.menu a:hover{color:var(--volt)}
+.call-chip{display:inline-flex;align-items:center;gap:8px;background:var(--volt);color:#111;padding:10px 18px;border-radius:999px;font-weight:900;text-decoration:none;font-size:14px;letter-spacing:.5px}
+/* hero */
+.hero{background:linear-gradient(rgba(10,10,10,.55),rgba(15,15,15,.94) 85%),url('images/hero.jpg') center/cover;padding:110px 0 90px;border-bottom:1px solid var(--line)}
+.hero .pill{display:inline-flex;align-items:center;gap:8px;background:var(--volt);color:#111;border-radius:999px;padding:8px 16px;font-size:13px;font-weight:900;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:22px}
+.hero h1{font-size:clamp(34px,5.5vw,54px);font-weight:900;max-width:17ch;margin-bottom:18px}
+.hero h1 em{font-style:normal;color:var(--volt)}
+.hero p{color:#d8d8d0;font-size:17.5px;max-width:52ch;margin-bottom:30px}
+.hero .actions{display:flex;gap:14px;flex-wrap:wrap}
+/* stats */
+.stats{border-bottom:1px solid var(--line);background:var(--ink2)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding-top:34px;padding-bottom:34px}
+.stat strong{display:block;font-size:32px;color:var(--volt);font-weight:900;letter-spacing:.5px}
+.stat span{color:var(--muted);font-size:13.5px;font-weight:600;text-transform:uppercase;letter-spacing:1px}
+/* welcome */
+.welcome{padding:80px 0}
+.welcome .cols{display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center}
+.welcome .photo{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line)}
+.welcome ul.ticks{list-style:none;margin:22px 0 0;display:grid;gap:12px}
+.welcome ul.ticks li{padding-left:30px;position:relative;color:#e2e2da;font-size:15px}
+.welcome ul.ticks li::before{content:"";position:absolute;left:0;top:7px;width:12px;height:12px;background:var(--volt);clip-path:polygon(14% 44%,0 65%,50% 100%,100% 16%,80% 0%,43% 62%)}
+/* programs */
+.programs{background:var(--ink2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:80px 0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
+.card{background:var(--ink3);border:1px solid var(--line);border-radius:var(--radius);padding:26px 24px}
+.card .num{font-size:13px;font-weight:900;color:var(--volt);letter-spacing:2px;margin-bottom:10px}
+.card h3{margin-bottom:8px}
+.card p{font-size:14.5px;color:var(--muted)}
+/* trainers */
+.trainers{padding:80px 0}
+.trainer-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:36px}
+.trainer{background:var(--ink3);border:1px solid var(--line);border-left:5px solid var(--volt);border-radius:14px;padding:26px}
+.trainer h3{font-size:19px}
+.trainer small{display:block;color:var(--volt);font-weight:800;font-size:12.5px;letter-spacing:1.5px;text-transform:uppercase;margin:4px 0 10px}
+.trainer p{font-size:14.5px;color:var(--muted)}
+/* steps */
+.steps{background:var(--ink2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:80px 0}
+.step-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:36px}
+.step{background:var(--ink3);border:1px solid var(--line);border-radius:var(--radius);padding:28px 24px;position:relative}
+.step .n{position:absolute;top:-16px;left:22px;background:var(--volt);color:#111;font-weight:900;font-size:14px;padding:5px 14px;border-radius:999px;letter-spacing:1px}
+.step h3{margin:8px 0 8px}
+.step p{font-size:14.5px;color:var(--muted)}
+/* gallery */
+.gallery{padding:80px 0}
+.grid-gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:36px}
+.grid-gallery figure{border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+.grid-gallery img{aspect-ratio:4/3;object-fit:cover;width:100%;transition:transform .3s}
+.grid-gallery img:hover{transform:scale(1.03)}
+/* reviews */
+.reviews{background:var(--ink2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:80px 0}
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
+.rev{background:var(--ink3);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.rev .stars{color:var(--volt);font-size:15px;letter-spacing:2px}
+.rev p{font-size:14.5px;color:#e2e2da;margin:10px 0 14px}
+.rev cite{font-style:normal;font-size:13.5px;font-weight:800;color:var(--volt)}
+/* visit */
+.visit{padding:80px 0}
+.visit .cols{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:stretch}
+.visit .info{background:var(--ink3);border:1px solid var(--line);border-radius:var(--radius);padding:30px}
+.visit .info .row{display:flex;gap:12px;padding:12px 0;border-bottom:1px dashed var(--line);font-size:15px;align-items:flex-start}
+.visit .info .row:last-child{border:0}
+.visit .info .row b{color:var(--volt);min-width:86px;font-size:12.5px;letter-spacing:1.5px;text-transform:uppercase;padding-top:3px}
+.visit iframe{width:100%;height:100%;min-height:360px;border:0;border-radius:var(--radius);border:1px solid var(--line)}
+/* faq */
+.faq{background:var(--ink2);border-top:1px solid var(--line);padding:80px 0}
+details{background:var(--ink3);border:1px solid var(--line);border-radius:14px;padding:18px 22px;margin-bottom:12px}
+details summary{cursor:pointer;font-weight:800;font-size:15px;color:#fff;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px;text-transform:uppercase;letter-spacing:.4px}
+details summary::after{content:"+";color:var(--volt);font-size:22px;font-weight:900}
+details[open] summary::after{content:"–"}
+details p{margin-top:10px;color:var(--muted);font-size:14.5px}
+/* cta */
+.cta{background:var(--volt);padding:70px 0;text-align:center;color:#111}
+.cta h2{color:#111;font-size:clamp(26px,4vw,38px)}
+.cta p{max-width:52ch;margin:10px auto 26px;color:#333;font-size:16px}
+.cta .btn{background:#111;color:var(--volt)}
+.cta .btn + .btn{margin-left:12px}
+/* footer */
+footer{background:#000;padding:44px 0 28px;border-top:1px solid var(--line);font-size:14px;color:#8a8a82}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:36px;margin-bottom:28px}
+footer h4{color:#fff;font-size:12.5px;letter-spacing:2px;text-transform:uppercase;margin-bottom:12px}
+footer a{color:#b9b9b0;text-decoration:none}
+footer a:hover{color:var(--volt)}
+footer .bottom{border-top:1px solid var(--line);padding-top:18px;font-size:13px;color:#7c7c74}
+.mob-call{display:none}
+@media(max-width:900px){
+ nav.menu{display:none}
+ .welcome .cols,.visit .cols{grid-template-columns:1fr}
+ .stats .wrap{grid-template-columns:repeat(2,1fr)}
+ .cards,.rev-grid,.grid-gallery,.step-grid,.trainer-grid{grid-template-columns:1fr}
+ footer .cols{grid-template-columns:1fr}
+ .cta .btn + .btn{margin:10px 0 0}
+ .mob-call{display:flex;gap:10px;justify-content:center;padding:16px 24px;background:var(--ink2);border-top:1px solid var(--line);flex-wrap:wrap}
+ .mob-call .btn{flex:1;min-width:200px}
+}
+</style>
+</head>
+<body>
+<a id="top"></a>
+<div class="topbar">
+  <div class="wrap">
+    <span>Mon–Sat: 5:00 AM – 11:00 PM · Sunday: Closed</span>
+    <span>228B, Hari Om Nagar, Ashok Nagar, Gorakhpur · <a href="tel:+918840476092">Call 088404 76092</a></span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="#top"><img src="images/icon-64.png" alt="Fitness Garage logo"><span>Fitness Garage<small>The Unisex Gym · Gorakhpur</small></span></a>
+    <nav class="menu">
+      <a href="#programs">Training</a><a href="#trainers">Trainers</a><a href="#gallery">Gallery</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a>
+    </nav>
+    <a class="call-chip" href="tel:+918840476092">Call Now</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="pill">4.6 ★ Rated · 221 Google Reviews</span>
+    <h1>Train hard. <em>Stay consistent.</em> See results.</h1>
+    <p>Fitness Garage is Ashok Nagar's unisex gym with certified trainers, the latest machines and an environment that keeps you coming back. Men and women, beginners to athletes.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="tel:+918840476092">Call 088404 76092</a>
+      <a class="btn btn-ghost" href="#programs">See Training</a>
+    </div>
+  </div>
+</section>
+
+<section class="stats">
+  <div class="wrap">
+    <div class="stat"><strong>4.6 ★</strong><span>221 Google reviews</span></div>
+    <div class="stat"><strong>Certified</strong><span>Experienced trainers</span></div>
+    <div class="stat"><strong>Latest</strong><span>Machines &amp; equipment</span></div>
+    <div class="stat"><strong>5 AM–11 PM</strong><span>Open Monday–Saturday</span></div>
+  </div>
+</section>
+
+<section class="welcome">
+  <div class="wrap cols">
+    <div>
+      <span class="eyebrow">Welcome to Fitness Garage</span>
+      <h2>One of Gorakhpur's <span>best-rated gyms</span></h2>
+      <p class="lead">A well-kept, fully equipped gym in Ashok Nagar with a wide variety of facilities and new equipment. Members call it the best unisex gym in Gorakhpur, and the owner personally thanks reviewers and stays involved.</p>
+      <ul class="ticks">
+        <li>Unisex gym, men and women welcome</li>
+        <li>Certified trainers with deep knowledge</li>
+        <li>Fresh routines, never the same boring workout</li>
+        <li>Latest machines and quality equipment</li>
+        <li>Awesome interior and a good training environment</li>
+        <li>Open early morning to late night, six days a week</li>
+      </ul>
+    </div>
+    <div class="photo"><img src="images/floor-rig.jpg" alt="Gym floor at Fitness Garage, Ashok Nagar, Gorakhpur"></div>
+  </div>
+</section>
+
+<section class="programs" id="programs">
+  <div class="wrap">
+    <span class="eyebrow">Training at Fitness Garage</span>
+    <h2>Everything you need <span>under one roof</span></h2>
+    <div class="cards">
+      <div class="card"><div class="num">01</div><h3>Strength &amp; Weights</h3><p>Free weights, dumbbell racks, cable stations and machines for a complete strength routine.</p></div>
+      <div class="card"><div class="num">02</div><h3>Cardio &amp; Functional</h3><p>Cardio zone and functional training with battle ropes, the yellow rig and open floor space.</p></div>
+      <div class="card"><div class="num">03</div><h3>Personal Guidance</h3><p>Certified trainers watch your form and keep your routine fresh, for every level.</p></div>
+      <div class="card"><div class="num">04</div><h3>Weight Management</h3><p>Structured workouts for weight loss and weight gain with trainer supervision.</p></div>
+      <div class="card"><div class="num">05</div><h3>Ladies Friendly</h3><p>A comfortable, respectful environment for women, with trainers on the floor.</p></div>
+      <div class="card"><div class="num">06</div><h3>Flexible Timings</h3><p>Open 5 AM to 11 PM, Monday to Saturday, so training fits around work and college.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="trainers" id="trainers">
+  <div class="wrap">
+    <span class="eyebrow">Your Coaches</span>
+    <h2>Trainers members <span>name in reviews</span></h2>
+    <p class="lead">Reviewers praise the trainers' behaviour, knowledge and the way they keep every session fresh.</p>
+    <div class="trainer-grid">
+      <div class="trainer"><h3>Akhil Sir</h3><small>Certified Trainer</small><p>Known for immense knowledge and routines that never get boring. A member favourite in reviews.</p></div>
+      <div class="trainer"><h3>Arshad Sir</h3><small>Certified Trainer</small><p>Guides members through new workouts with patience and energy, from beginners to regulars.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="steps">
+  <div class="wrap">
+    <span class="eyebrow">Getting Started</span>
+    <h2>Start in <span>three easy steps</span></h2>
+    <div class="step-grid">
+      <div class="step"><span class="n">STEP 1</span><h3>Visit or Call</h3><p>Walk in at 228B, Hari Om Nagar or call 088404 76092. See the floor and talk to the trainers.</p></div>
+      <div class="step"><span class="n">STEP 2</span><h3>Pick Your Plan</h3><p>Choose a membership plan that fits you. Trainers set a routine for your goal.</p></div>
+      <div class="step"><span class="n">STEP 3</span><h3>Train &amp; Progress</h3><p>Work out with guidance, track your progress and keep the routine fresh.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="gallery" id="gallery">
+  <div class="wrap">
+    <span class="eyebrow">Inside the Garage</span>
+    <h2>The <span>training floor</span></h2>
+    <div class="grid-gallery">
+      <figure><img src="images/floor-busy.jpg" alt="Members training on the gym floor at Fitness Garage"></figure>
+      <figure><img src="images/dumbbells.jpg" alt="FITLINE dumbbell rack at Fitness Garage"></figure>
+      <figure><img src="images/machines.jpg" alt="Latest machines at Fitness Garage"></figure>
+      <figure><img src="images/battle-ropes.jpg" alt="Functional training with battle ropes"></figure>
+      <figure><img src="images/cable-machine.jpg" alt="FITLINE cable station"></figure>
+      <figure><img src="images/reception.jpg" alt="Reception and lockers at Fitness Garage"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <span class="eyebrow">Member Reviews</span>
+    <h2>Rated 4.6 ★ by <span>221 members</span></h2>
+    <div class="rev-grid">
+      <div class="rev"><div class="stars">★★★★★</div><p>"It's one of the best gyms in Gorakhapur. It has varieties of facilities with new equipments to offer you. Trainers Akhil Sir and Arshad Sir have immense knowledge and will never let you bore with the same routine."</p><cite>Radhika Agrawal, Google review</cite></div>
+      <div class="rev"><div class="stars">★★★★★</div><p>"Best unisex gym in Gorakhpur with awesome interior and latest machines and equipments. Certified trainers."</p><cite>Ashwani Singh, Google review</cite></div>
+      <div class="rev"><div class="stars">★★★★★</div><p>"Excellent trainers, good environment with all facilities. Highly recommended for anyone serious about fitness."</p><cite>Kshma Rai, Google review</cite></div>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <span class="eyebrow">Visit Us</span>
+    <h2>Fitness Garage, <span>Ashok Nagar</span></h2>
+    <div class="cols">
+      <div class="info">
+        <div class="row"><b>Address</b><span>228B, Hari Om Nagar, Ashok Nagar, Gorakhpur, Uttar Pradesh 273004</span></div>
+        <div class="row"><b>Phone</b><span><a href="tel:+918840476092" style="color:var(--volt);text-decoration:none;font-weight:700">088404 76092</a></span></div>
+        <div class="row"><b>Hours</b><span>Monday to Saturday: 5:00 AM – 11:00 PM<br>Sunday: Closed</span></div>
+        <div class="row"><b>For</b><span>Men and women · all fitness levels welcome</span></div>
+        <div style="margin-top:20px;display:flex;gap:10px;flex-wrap:wrap">
+          <a class="btn btn-primary" href="tel:+918840476092">Call Now</a>
+          <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=26.7819091,83.3782154" target="_blank" rel="noopener">Get Directions</a>
+        </div>
+      </div>
+      <iframe title="Map to Fitness Garage, Ashok Nagar, Gorakhpur" src="https://www.google.com/maps?q=26.7819091,83.3782154&z=16&output=embed" loading="lazy"></iframe>
+    </div>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="wrap">
+    <span class="eyebrow">Questions</span>
+    <h2>Common <span>questions</span></h2>
+    <div style="margin-top:30px">
+      <details><summary>What are the gym timings?</summary><p>Fitness Garage is open Monday to Saturday, 5:00 AM to 11:00 PM. Sunday is closed.</p></details>
+      <details><summary>Is it a unisex gym?</summary><p>Yes. Fitness Garage is a unisex gym in Ashok Nagar, Gorakhpur. Men and women train here in a comfortable, respectful environment.</p></details>
+      <details><summary>Are the trainers certified?</summary><p>Yes, the trainers are certified and experienced. Members regularly praise Akhil Sir and Arshad Sir in Google reviews for their knowledge and fresh routines.</p></details>
+      <details><summary>What are the membership fees?</summary><p>Call 088404 76092 or visit the gym to know the current membership plans and any joining offers.</p></details>
+      <details><summary>Where exactly is the gym?</summary><p>228B, Hari Om Nagar, Ashok Nagar, Gorakhpur, Uttar Pradesh 273004. The map above shows the exact location.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Your first workout is waiting.</h2>
+    <p>Call or visit Fitness Garage today. Talk to the trainers, see the floor, and start your routine this week.</p>
+    <a class="btn" href="tel:+918840476092">Call 088404 76092</a>
+    <a class="btn" href="https://wa.me/918840476092?text=Hi%2C%20I%20want%20to%20join%20Fitness%20Garage%20in%20Ashok%20Nagar%2C%20Gorakhpur." target="_blank" rel="noopener">WhatsApp Us</a>
+  </div>
+</section>
+
+<div class="mob-call">
+  <a class="btn btn-primary" href="tel:+918840476092">Call 088404 76092</a>
+  <a class="btn btn-ghost" href="https://wa.me/918840476092?text=Hi%2C%20I%20want%20to%20join%20Fitness%20Garage%20in%20Ashok%20Nagar%2C%20Gorakhpur." target="_blank" rel="noopener">WhatsApp</a>
+</div>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>Fitness Garage</h4>
+        <p>The unisex gym in Ashok Nagar, Gorakhpur, with certified trainers, the latest machines and a 4.6 star rating from 221 Google reviews.</p>
+      </div>
+      <div>
+        <h4>Timings</h4>
+        <p>Monday–Saturday: 5:00 AM – 11:00 PM<br>Sunday: Closed</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p><a href="tel:+918840476092">088404 76092</a><br>228B, Hari Om Nagar, Ashok Nagar, Gorakhpur, UP 273004</p>
+      </div>
+    </div>
+    <div class="bottom">© 2026 Fitness Garage, Gorakhpur. All rights reserved.</div>
+  </div>
+</footer>
+</body>
+</html>
